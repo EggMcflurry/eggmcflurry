@@ -10,9 +10,9 @@
 
 ### 🕹️ PLAYER STATS
 
-- 👾 Currently working on ...
-- 🍄 Currently learning ...
-- 💾 Fun fact: ...
+- 👾 Hej
+- 🍄 På
+- 💾 Dig
 
 ---
 
